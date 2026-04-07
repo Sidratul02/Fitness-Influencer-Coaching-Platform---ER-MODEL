@@ -1,7 +1,7 @@
-# Online Fitness Coaching Platform ER Design
+# Fitness Influencer Coaching Platform ER Design
 
 ## Overview
-This ER model describes an online fitness coaching ecosystem for trainers and influencers who manage multiple clients online. It supports client onboarding, plan sales, subscription management, consultation scheduling, progress tracking, and regular check-ins.
+This ER model describes an fitness influencer coaching ecosystem for trainers and influencers who manage multiple clients online. It supports client onboarding, plan sales, subscription management, consultation scheduling, progress tracking, and regular check-ins.
 
 ## Core Entities
 - `User` - core account record for both clients and trainers.
